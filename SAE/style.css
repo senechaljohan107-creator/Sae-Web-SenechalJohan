@@ -1,0 +1,58 @@
+/* Style général appliqué à toutes les pages */
+body {
+  font-family: Arial, sans-serif; /* Police d'écriture */
+  max-width: 800px;               /* Largeur maximale du contenu */
+  margin: 0 auto;                 /* Centre la page horizontalement */
+  padding: 20px;                  /* Espace intérieur autour du contenu */
+  line-height: 1.5;               /* Espace entre les lignes de texte */
+}
+
+/* Style du menu de navigation */
+nav {
+  text-align: center; /* Centre les liens du menu */
+  margin-bottom: 40px; /* Espace sous le menu */
+}
+
+/* Style des liens dans le menu */
+nav a {
+  margin: 0 15px;        /* Espace à gauche et à droite de chaque lien */
+  text-decoration: none; /* Enlève le soulignement par défaut des liens */
+  color: black;          /* Couleur du texte en noir */
+}
+
+/* Effet quand la souris passe sur un lien du menu */
+nav a:hover {
+  text-decoration: underline; /* Souligne le lien au survol */
+}
+
+/* Style des grands titres */
+h1 {
+  text-align: center; /* Centre le titre principal */
+}
+
+/* Style des sous-titres */
+h2 {
+  margin-top: 30px;      /* Espace au-dessus du sous-titre */
+  border: none;          /* Supprime toute bordure */
+  text-decoration: none; /* Supprime tout soulignement */
+}
+
+/* Centre les informations de contact sur le CV */
+.infos-contact {
+  text-align: center;
+}
+
+/* Style spécial uniquement pour la page d'accueil  */
+.accueil {
+  text-align: center; /* Centre tout le contenu */
+}
+
+/* Descend le menu uniquement sur la page d'accueil */
+.accueil nav {
+  margin-top: 250px;
+}
+
+/* Écarte  les liens du menu sur la page d'accueil */
+.accueil nav a {
+  margin: 0 30px;
+}
